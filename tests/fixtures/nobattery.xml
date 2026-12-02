@@ -1,0 +1,6 @@
+<?xml version="1.0"?>
+<!-- Fixture: tidak ada baterai (misal PC desktop) — InstalledBatteries kosong. -->
+<BatteryReport>
+  <InstalledBatteries>
+  </InstalledBatteries>
+</BatteryReport>

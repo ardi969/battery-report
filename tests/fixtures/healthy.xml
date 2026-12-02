@@ -1,0 +1,70 @@
+<?xml version="1.0"?>
+<!-- Fixture: baterai sehat. Design 56160 mWh, full 52000 mWh (92,6%), 120 siklus. -->
+<BatteryReport>
+  <InstalledBatteries>
+    <Battery>
+      <DesignCapacity>56160</DesignCapacity>
+      <FullChargeCapacity>52000</FullChargeCapacity>
+      <CycleCount>120</CycleCount>
+      <Id>SMP-BATT-01</Id>
+      <Manufacturer>SMP</Manufacturer>
+      <SerialNumber>12345</SerialNumber>
+      <Chemistry>LION</Chemistry>
+      <DesignVoltage>11550</DesignVoltage>
+    </Battery>
+  </InstalledBatteries>
+  <BatteryUsage>
+    <Entry>
+      <StartTime>2026-12-01 09:00:00</StartTime>
+      <State>Active</State>
+      <Source>Battery</Source>
+      <Duration>01:00:00</Duration>
+      <EnergyDrained>8000 mWh</EnergyDrained>
+    </Entry>
+    <Entry>
+      <StartTime>2026-12-01 10:00:00</StartTime>
+      <State>Active</State>
+      <Source>AC</Source>
+      <Duration>02:00:00</Duration>
+      <EnergyDrained>0 mWh</EnergyDrained>
+    </Entry>
+  </BatteryUsage>
+  <BatteryCapacityHistory>
+    <Entry>
+      <StartTime>2026-06-01 00:00:00</StartTime>
+      <FullChargeCapacity>55000</FullChargeCapacity>
+      <DesignCapacity>56160</DesignCapacity>
+    </Entry>
+    <Entry>
+      <StartTime>2026-12-01 00:00:00</StartTime>
+      <FullChargeCapacity>52000</FullChargeCapacity>
+      <DesignCapacity>56160</DesignCapacity>
+    </Entry>
+  </BatteryCapacityHistory>
+  <BatteryLifeEstimates>
+    <Entry>
+      <StartTime>2026-11-30 09:00:00</StartTime>
+      <Duration>00:30:00</Duration>
+      <Period>Active</Period>
+      <FullChargeCapacity>52500</FullChargeCapacity>
+      <DesignCapacity>56160</DesignCapacity>
+      <EstimatedDuration>06:00:00</EstimatedDuration>
+    </Entry>
+    <Entry>
+      <StartTime>2026-12-01 09:00:00</StartTime>
+      <Duration>01:00:00</Duration>
+      <Period>Active</Period>
+      <FullChargeCapacity>52000</FullChargeCapacity>
+      <DesignCapacity>56160</DesignCapacity>
+      <EstimatedDuration>06:30:00</EstimatedDuration>
+    </Entry>
+    <Entry>
+      <StartTime>2026-12-01 09:00:00</StartTime>
+      <Duration>01:00:00</Duration>
+      <Period>Connected standby</Period>
+      <FullChargeCapacity>52000</FullChargeCapacity>
+      <DesignCapacity>56160</DesignCapacity>
+      <EstimatedDuration>48:00:00</EstimatedDuration>
+    </Entry>
+  </BatteryLifeEstimates>
+</BatteryReport>

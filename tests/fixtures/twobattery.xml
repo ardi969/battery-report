@@ -1,0 +1,37 @@
+<?xml version="1.0"?>
+<!-- Fixture: dua baterai. Baterai 1: 52000/56160 (92,6%), baterai 2: 18000/20000 (90%).
+     Agregat: 70000/76160 = 91,9%. Estimasi dari BatteryLifeEstimates 04:15:00. -->
+<BatteryReport>
+  <InstalledBatteries>
+    <Battery>
+      <DesignCapacity>56160</DesignCapacity>
+      <FullChargeCapacity>52000</FullChargeCapacity>
+      <CycleCount>120</CycleCount>
+      <Id>SMP-BATT-01</Id>
+      <Manufacturer>SMP</Manufacturer>
+      <SerialNumber>12345</SerialNumber>
+      <Chemistry>LION</Chemistry>
+      <DesignVoltage>11550</DesignVoltage>
+    </Battery>
+    <Battery>
+      <DesignCapacity>20000</DesignCapacity>
+      <FullChargeCapacity>18000</FullChargeCapacity>
+      <CycleCount>45</CycleCount>
+      <Id>CEL-BATT-02</Id>
+      <Manufacturer>Celxpert</Manufacturer>
+      <SerialNumber>54321</SerialNumber>
+      <Chemistry>LION</Chemistry>
+      <DesignVoltage>7600</DesignVoltage>
+    </Battery>
+  </InstalledBatteries>
+  <BatteryLifeEstimates>
+    <Entry>
+      <StartTime>2026-12-01 09:00:00</StartTime>
+      <Duration>01:00:00</Duration>
+      <Period>Active</Period>
+      <FullChargeCapacity>70000</FullChargeCapacity>
+      <DesignCapacity>76160</DesignCapacity>
+      <EstimatedDuration>04:15:00</EstimatedDuration>
+    </Entry>
+  </BatteryLifeEstimates>
+</BatteryReport>

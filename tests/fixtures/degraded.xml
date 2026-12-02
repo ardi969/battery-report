@@ -1,0 +1,46 @@
+<?xml version="1.0"?>
+<!-- Fixture: baterai aus. Design 48000 mWh, full 24000 mWh (50,0%), 850 siklus.
+     Tanpa BatteryLifeEstimates: estimasi harus dihitung dari laju drain
+     BatteryUsage (9000 mWh / 1 jam = 9000 mW -> 24000/9000 = 2,67 jam = 02:40). -->
+<BatteryReport>
+  <InstalledBatteries>
+    <Battery>
+      <DesignCapacity>48000</DesignCapacity>
+      <FullChargeCapacity>24000</FullChargeCapacity>
+      <CycleCount>850</CycleCount>
+      <Id>LGC-BATT-02</Id>
+      <Manufacturer>LGC</Manufacturer>
+      <SerialNumber>67890</SerialNumber>
+      <Chemistry>LION</Chemistry>
+      <DesignVoltage>11400</DesignVoltage>
+    </Battery>
+  </InstalledBatteries>
+  <BatteryUsage>
+    <Entry>
+      <StartTime>2026-12-01 08:00:00</StartTime>
+      <State>Active</State>
+      <Source>Battery</Source>
+      <Duration>00:30:00</Duration>
+      <EnergyDrained>4500 mWh</EnergyDrained>
+    </Entry>
+    <Entry>
+      <StartTime>2026-12-01 08:30:00</StartTime>
+      <State>Active</State>
+      <Source>Battery</Source>
+      <Duration>00:30:00</Duration>
+      <EnergyDrained>4500 mWh</EnergyDrained>
+    </Entry>
+  </BatteryUsage>
+  <BatteryCapacityHistory>
+    <Entry>
+      <StartTime>2024-01-01 00:00:00</StartTime>
+      <FullChargeCapacity>47000</FullChargeCapacity>
+      <DesignCapacity>48000</DesignCapacity>
+    </Entry>
+    <Entry>
+      <StartTime>2026-12-01 00:00:00</StartTime>
+      <FullChargeCapacity>24000</FullChargeCapacity>
+      <DesignCapacity>48000</DesignCapacity>
+    </Entry>
+  </BatteryCapacityHistory>
+</BatteryReport>
